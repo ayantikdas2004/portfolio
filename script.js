@@ -1,6 +1,6 @@
 /**
  * ====================================================
- * ALEX MERCER PORTFOLIO — script.js
+ * AYANTIK DAS PORTFOLIO — script.js
  * Handles: parallax, scroll reveal, cursor, theme,
  *          text rotation, skill bars, form, navbar
  * ====================================================
