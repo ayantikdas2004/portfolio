@@ -1,5 +1,5 @@
 /* ====================================================
-   ALEX MERCER PORTFOLIO — styles.css
+   AYANTIK DAS PORTFOLIO — styles.css
    Design: Dark editorial with electric accent
    ==================================================== */
 
@@ -38,6 +38,7 @@
 
 /* Light theme overrides */
 [data-theme="light"] {
+  --accent: #008c7a;
   --bg: #f5f7ff;
   --bg-2: #eef1fb;
   --bg-3: #e8ecf8;
