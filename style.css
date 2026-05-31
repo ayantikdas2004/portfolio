@@ -564,7 +564,7 @@ input, textarea { font-family: inherit; }
 .about-image-wrap { position: relative; }
 .about-image-frame {
   position: relative;
-  aspect-ratio: 1.06 / 1.5;
+  aspect-ratio: 1. / 1.1;
   border-radius: var(--radius-xl);
   overflow: hidden;
 }
