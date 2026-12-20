@@ -765,7 +765,11 @@ input, textarea { font-family: inherit; }
   font-size: 0.7rem; font-weight: 600;
   letter-spacing: 0.1em; text-transform: uppercase;
 }
-.project-year { color: var(--text-muted); }
+
+.project-year { 
+  color: var(--text-muted); 
+  padding-top: 0.3rem;
+}
 .project-type {
   color: var(--accent);
   padding: 0.15rem 0.6rem;
