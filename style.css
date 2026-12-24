@@ -437,7 +437,7 @@ input, textarea { font-family: inherit; }
   display: inline-block;
   position: relative;
   height: 1.6em;           /* one line tall */
-  min-width: 10ch;          /* reserve space so layout doesn't jump */
+  min-width: 16ch;          /* reserve space so layout doesn't jump */
   overflow: hidden;        /* clip words that are offscreen */
   vertical-align: bottom;
 }
